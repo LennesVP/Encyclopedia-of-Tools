@@ -340,5 +340,47 @@
   "categoria": "Redes / Transferencia de Archivos",
   "descripcion": "Plataforma ultrarrápida para enviar archivos de cualquier tamaño directamente desde el escritorio. Ideal para compartir respaldos pesados o imágenes de disco sin límites de subida.",
   "enlace": "https://blip.net/"
-}
+},
+  {
+    "nombre": "Organic Maps",
+    "categoria": "Navegación / Privacidad",
+    "descripcion": "Aplicación de mapas offline orientada a la privacidad, sin rastreadores ni anuncios. Utiliza los datos libres de OpenStreetMap para navegación GPS.",
+    "enlace": "https://organicmaps.app/es/"
+  },
+  {
+    "nombre": "OpenStreetMap",
+    "categoria": "Navegación / Open Source",
+    "descripcion": "El mapa del mundo de uso libre y colaborativo. La mejor base de datos cartográfica de código abierto, construida y mantenida por la comunidad.",
+    "enlace": "https://www.openstreetmap.org/"
+  },
+  {
+    "nombre": "Kagi Search",
+    "categoria": "Buscadores / Privacidad",
+    "descripcion": "Buscador premium libre de publicidad y rastreadores. Permite personalizar fuertemente los resultados para obtener información técnica precisa y sin ruido.",
+    "enlace": "https://kagi.com/"
+  },
+  {
+    "nombre": "SearXNG",
+    "categoria": "Buscadores / Open Source",
+    "descripcion": "Metabuscador gratuito y respetuoso con la privacidad. Agrupa resultados de múltiples motores de búsqueda sin perfilar a los usuarios.",
+    "enlace": "https://github.com/searxng/searxng"
+  },
+  {
+    "nombre": "Neovim",
+    "categoria": "Desarrollo / Terminal",
+    "descripcion": "Editor de texto hiper-extensible basado en Vim. Operado puramente desde la consola, diseñado para refactorizar código y escribir scripts a velocidad extrema.",
+    "enlace": "https://neovim.io/"
+  },
+  {
+    "nombre": "Aegis Authenticator",
+    "categoria": "Seguridad / Criptografía",
+    "descripcion": "Gestor de tokens 2FA de código abierto para Android. Completamente offline, seguro, y con capacidad de exportar copias de seguridad encriptadas.",
+    "enlace": "https://getaegis.app/"
+  },
+  {
+    "nombre": "Ente Auth",
+    "categoria": "Seguridad / Criptografía",
+    "descripcion": "Autenticador 2FA de código abierto con sincronización cifrada de extremo a extremo. Excelente para respaldar y usar tokens de forma segura en múltiples dispositivos.",
+    "enlace": "https://ente.com/auth/"
+  }
 ]
