@@ -382,5 +382,53 @@
     "categoria": "Seguridad / Criptografía",
     "descripcion": "Autenticador 2FA de código abierto con sincronización cifrada de extremo a extremo. Excelente para respaldar y usar tokens de forma segura en múltiples dispositivos.",
     "enlace": "https://ente.com/auth/"
+  },
+  {
+    "nombre": "KeePassXC",
+    "categoria": "Seguridad / Criptografía",
+    "descripcion": "Gestor de contraseñas offline, multiplataforma y de código abierto. Almacena tus credenciales en una base de datos local fuertemente encriptada sin depender de ninguna nube.",
+    "enlace": "https://keepassxc.org/"
+  },
+  {
+    "nombre": "Vaultwarden",
+    "categoria": "Seguridad / Self-Hosted",
+    "descripcion": "Servidor alternativo y ultraligero escrito en Rust, compatible con los clientes oficiales de Bitwarden. Perfecto para desplegar tu propio gestor de contraseñas en una nube privada.",
+    "enlace": "https://github.com/dani-garcia/vaultwarden"
+  },
+  {
+    "nombre": "Syncthing",
+    "categoria": "Redes / Self-Hosted",
+    "descripcion": "Programa de sincronización continua de archivos peer-to-peer (P2P). Transfiere datos entre tus computadoras y dispositivos de forma segura, descentralizada y cifrada.",
+    "enlace": "https://syncthing.net/"
+  },
+  {
+    "nombre": "darktable",
+    "categoria": "Multimedia / Fotografía",
+    "descripcion": "Aplicación de código abierto para el flujo de trabajo fotográfico y revelado de archivos RAW. Una alternativa potente, profesional y gratuita a Adobe Lightroom.",
+    "enlace": "https://www.darktable.org/"
+  },
+  {
+    "nombre": "LibreSprite",
+    "categoria": "Multimedia / Diseño",
+    "descripcion": "Programa libre para crear y animar Pixel Art (bifurcación comunitaria de Aseprite). Ideal para desarrolladores de juegos indie y artistas digitales.",
+    "enlace": "https://libresprite.github.io/#!/"
+  },
+  {
+    "nombre": "Tahoma2D",
+    "categoria": "Multimedia / Animación",
+    "descripcion": "Software potente y gratuito para creadores de animación 2D y Stop Motion. Basado en el motor de OpenToonz, pero con una interfaz más limpia e intuitiva.",
+    "enlace": "https://tahoma2d.org/"
+  },
+  {
+    "nombre": "LMMS",
+    "categoria": "Multimedia / Audio",
+    "descripcion": "Estación de trabajo de audio digital (DAW) de código abierto. Una alternativa robusta a FL Studio para componer ritmos, mezclar sonidos y producir música.",
+    "enlace": "https://lmms.io/"
+  },
+  {
+    "nombre": "Okular",
+    "categoria": "Productividad / Documentos",
+    "descripcion": "El visor de documentos universal del entorno KDE. Multiplataforma, ligero y ultrarrápido para leer PDF, ePub, cómics, imágenes y renderizar Markdown.",
+    "enlace": "https://okular.kde.org/es/"
   }
 ]
