@@ -27,5 +27,12 @@
     "plataforma": "General",
     "descripcion": "¿El cliente olvidó su clave pero está autocompletada con asteriscos en su navegador? Usa este truco forense:\n\n1. Haz clic derecho sobre los asteriscos de la contraseña.\n2. Selecciona 'Inspeccionar' (Se abrirá el panel de código del navegador).\n3. Busca la línea azul resaltada. Ahí verás un código que dice: type=\"password\"\n4. Haz doble clic en la palabra 'password', bórrala y escribe 'text'.\n5. Presiona Enter. ¡Los asteriscos se convertirtransformarán en la contraseña real!",
     "advertencia": "⚠️ Nota Técnica: Este cambio es visual y estrictamente temporal. Si recargas la página (F5), la contraseña volverá a ocultarse tras los asteriscos."
-  }
+  },
+  {
+  "titulo": "Extraer Videos Ocultos (Bypass de Red)",
+  "autor": "TREMEND Toolkit",
+  "plataforma": "Navegadores Web",
+  "descripcion": "Aprende a robar el flujo de datos original de páginas con múltiples reproductores (Iframes) para forzar la descarga del video:\n\n1. Abre la página del video en tu navegador.\n2. Presiona F12 (o clic derecho -> Inspeccionar) y ve a la pestaña 'Red' (Network).\n3. Dale 'Play' al video para que comience a reproducirse.\n4. En la barra de filtro escribe: m3u8 o mp4.\n5. Haz clic derecho en el archivo que aparezca y selecciona 'Copiar dirección de enlace'.\n6. Ve a TREMEND -> Categoría 'Soporte Técnico' -> Función 4 (Descargador Universal Multimedia) y pega el enlace allí.",
+  "advertencia": "Este método no falla porque intercepta el archivo en bruto desde el router de tu navegador, burlando los reproductores falsos y la encriptación de la página."
+}
 ]
