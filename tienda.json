@@ -8,7 +8,6 @@
   },
   {
     "producto": "IObit Uninstaller 15 Pro",
-    "precio_oficial": "Valor de la Licencia:",
     "precio_tremend": "€50 EUR (Aprox. $215,000 COP)",
     "descripcion": "Herramienta avanzada para desinstalar programas por completo. Elimina aplicaciones rebeldes, extensiones maliciosas y limpia todos los archivos residuales que ralentizan el sistema operativo.",
     "caracteristicas": "✔️ Desinstalación forzada de programas bloqueados.\n✔️ Limpieza automática de restos en el registro.\n✔️ Monitor de instalación en tiempo real.\n✔️ Bloqueo de notificaciones y pop-ups molestos.",
@@ -16,7 +15,6 @@
   },
   {
     "producto": "Ashampoo PDF Pro 5",
-    "precio_oficial": "Valor de la Licencia:",
     "precio_tremend": "€50 EUR (Aprox. $215,000 COP)",
     "descripcion": "La solución completa para gestionar y editar tus documentos PDF. Permite crear, convertir, editar, fusionar y proteger archivos PDF con la misma agilidad que un procesador de textos.",
     "caracteristicas": "✔️ Edición directa de texto, imágenes y diseño.\n✔️ Conversión precisa a Word, Excel y formatos de texto.\n✔️ Cifrado de documentos y firma digital avanzada.\n✔️ Creación y edición de formularios interactivos.",
@@ -24,7 +22,6 @@
   },
   {
     "producto": "IObit Malware Fighter 13 PRO",
-    "precio_oficial": "Valor de la Licencia:",
     "precio_tremend": "€50 EUR (Aprox. $215,000 COP)",
     "descripcion": "Protección cibernética de última generación. Combina el potente motor antimalware de IObit con el motor antivirus líder de Bitdefender para bloquear amenazas, ransomware y hackers en tiempo real.",
     "caracteristicas": "✔️ Motor de escaneo dual (IObit + Bitdefender).\n✔️ Protección estricta de cámara web y carpetas privadas.\n✔️ Bloqueo proactivo contra ataques de Ransomware.\n✔️ Seguridad total para navegación online y descargas.",
@@ -32,7 +29,6 @@
   },
   {
     "producto": "EaseUS Data Recovery Wizard Professional (Actualizaciones de por vida)",
-    "precio_oficial": "Valor de la Licencia:",
     "precio_tremend": "€165 EUR (Aprox. $709,500 COP)",
     "descripcion": "El software de recuperación de datos más potente del mercado. Restaura archivos borrados por accidente, discos duros formateados, particiones perdidas o sistemas atacados por virus destructivos.",
     "caracteristicas": "✔️ Recuperación de datos ilimitada y sin restricciones.\n✔️ Reparación automática de fotos y vídeos corruptos.\n✔️ Soporte absoluto para discos duros, SSD, USB y tarjetas SD.\n✔️ Licencia vitalicia con actualizaciones garantizadas para siempre.",
@@ -40,7 +36,6 @@
   },
   {
     "producto": "EaseUS Video Downloader (Lifetime Upgrades)",
-    "precio_oficial": "Valor de la Licencia:",
     "precio_tremend": "€80 EUR (Aprox. $344,000 COP)",
     "descripcion": "Descargador de vídeos de máxima velocidad. Permite obtener y guardar contenido multimedia de más de 1000 sitios web en calidad original para visualización sin conexión.",
     "caracteristicas": "✔️ Descarga de vídeos en resoluciones extremas 4K y 8K.\n✔️ Extracción de audio directa a formato MP3 de alta calidad.\n✔️ Descarga masiva de canales completos y listas de reproducción.\n✔️ Licencia permanente con soporte y actualizaciones continuas.",
@@ -48,7 +43,6 @@
   },
   {
     "producto": "Bandizip Edición Profesional",
-    "precio_oficial": "Valor de la Licencia",
     "precio_tremend": "$50.00 USD (Aprox. $175,000 COP)",
     "descripcion": "Potente y rápido gestor de compresión y descompresión de archivos. Su licencia permite utilizarse en cualquier lugar (hogares y negocios) tanto para fines comerciales como no comerciales.",
     "caracteristicas": "✔️ Licencia permanente y de por vida.\n✔️ Licencia de usuario único válida para instalarse en hasta 5 ordenadores simultáneamente.\n✔️ Gestión inteligente: Al registrar un 6to PC, se desactiva automáticamente el más antiguo.",
@@ -56,7 +50,6 @@
   },
   {
     "producto": "Internet Download Manager (IDM) - Licencia De Por Vida",
-    "precio_oficial": "Valor de la Licencia",
     "precio_tremend": "€30.00 EUR (Aprox. $122,000 COP)",
     "descripcion": "El acelerador y gestor de descargas más reconocido a nivel mundial. Permite pausar, reanudar y programar descargas, acelerando la velocidad hasta 5 veces gracias a su tecnología de segmentación dinámica.",
     "caracteristicas": "✔️ Licencia Permanente (De por vida).\n✔️ Válida para uso en 1 solo PC.\n✔️ Integración total con todos los navegadores populares (Chrome, Edge, Firefox).",
@@ -64,7 +57,6 @@
   },
   {
     "producto": "Microsoft Office 2024 Professional Plus",
-    "precio_oficial": "Valor de la Licencia:",
     "precio_tremend": "€50.00 EUR (Aprox. $215,000 COP)",
     "descripcion": "La suite definitiva de ofimática para profesionales y estudiantes. Aumenta tu productividad al máximo con las versiones más modernas de Word, Excel y PowerPoint, olvidándote para siempre de las molestas suscripciones mensuales o anuales.",
     "caracteristicas": "✔️ Licencia Original y Permanente (Pago único de por vida).\n✔️ Válida para activación completa en 1 solo ordenador.\n✔️ Incluye la suite completa: Word, Excel, PowerPoint, Outlook, Access y Publisher.\n✔️ Actualizaciones de seguridad oficiales directamente desde los servidores de Microsoft.",
@@ -72,42 +64,42 @@
   },
   {
     "producto": "EaseUS Data Recovery Wizard Pro (Lifetime)",
-    "precio_tremend": "150 €",
+    "precio_tremend": "€150.00 EUR (Aprox. $540,000 COP)",
     "descripcion": "El software de recuperación de datos más potente del mercado. Rescata archivos borrados, discos formateados o particiones dañadas con una tasa de éxito inigualable.",
     "caracteristicas": "✅ Licencia válida para 1 PC.\n✅ Actualizaciones de por vida (Lifetime Upgrades) garantizadas.\n✅ Recupera documentos, fotos, correos y videos de Discos Duros, SSDs y USBs.",
     "advertencia": "Licencia atada a 1 solo ordenador. En caso de formatear el mismo PC, la licencia se puede reactivar."
   },
   {
     "producto": "Ashampoo Office 9",
-    "precio_tremend": "50 €",
+    "precio_tremend": "€50.00 EUR (Aprox. $180,000 COP)",
     "descripcion": "La alternativa definitiva a Microsoft Office. Un paquete ofimático rápido, ligero y profesional, sin necesidad de pagar suscripciones mensuales.",
     "caracteristicas": "✅ Incluye Procesador de textos, Hoja de cálculo y Presentaciones.\n✅ Total compatibilidad con formatos originales de MS Word, Excel y PowerPoint.\n✅ Instalación de pago único.",
     "advertencia": "Licencia permanente. No caduca ni requiere pagos anuales."
   },
   {
     "producto": "Ashampoo PDF Pro 5",
-    "precio_tremend": "50 €",
+    "precio_tremend": "€50.00 EUR (Aprox. $180,000 COP)",
     "descripcion": "El editor de PDF todo en uno. Te permite leer, crear, editar y proteger documentos PDF con la misma facilidad con la que escribes en Word.",
     "caracteristicas": "✅ Edición profunda de texto, imágenes y diseño en cualquier PDF.\n✅ Unión de múltiples archivos y encriptación de seguridad.\n✅ Función OCR para reconocer texto en documentos escaneados.",
     "advertencia": "El software de edición es de pago único y permanente."
   },
   {
     "producto": "SwifDoo PDF (Lifetime)",
-    "precio_tremend": "100 €",
+    "precio_tremend": "€100.00 EUR (Aprox. $360,000 COP)",
     "descripcion": "Solución de gestión de PDF ultrarrápida y versátil. Ideal para usuarios que necesitan modificar o firmar documentos de manera ágil sin consumir los recursos del sistema.",
     "caracteristicas": "✅ Válido para 1 dispositivo (A elegir entre PC o Mac).\n✅ Licencia Vitalicia (Para toda la vida).\n✅ Conversión instantánea de PDF a formatos de Word, Excel, CAD e Imágenes.",
     "advertencia": "Debes elegir si activarás la licencia en un entorno Windows o en un ecosistema Mac."
   },
   {
     "producto": "EaseUS PDF Editor (Lifetime)",
-    "precio_tremend": "80 €",
+    "precio_tremend": "€80.00 EUR (Aprox. $300,000 COP)",
     "descripcion": "Software de edición premium diseñado por EaseUS. Combina un lector, un creador y un editor avanzado para flujos de trabajo corporativos.",
     "caracteristicas": "✅ Actualizaciones de por vida incluidas.\n✅ Herramientas de colaboración, comentarios y firmas digitales.\n✅ Compresión de PDFs pesados sin pérdida de calidad visual.",
     "advertencia": "Pago único con soporte y mejoras futuras incluidas por el fabricante."
   },
   {
     "producto": "EaseUS Video Downloader (Lifetime)",
-    "precio_tremend": "50 €",
+    "precio_tremend": "€50.00 EUR (Aprox. $180,000 COP)",
     "descripcion": "Potente motor de descarga multimedia. Te permite bajar videos, listas de reproducción completas y canales enteros de cualquier plataforma de internet.",
     "caracteristicas": "✅ ¡Megapack! Licencia multi-equipo válida para 3 ordenadores.\n✅ Actualizaciones de por vida incluidas.\n✅ Soporta descarga en máxima resolución (4K/8K) y extracción de audio a MP3.",
     "advertencia": "Excelente para compartir el costo de la licencia con otros 2 colegas o familiares."
