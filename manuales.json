@@ -34,5 +34,12 @@
   "plataforma": "Navegadores Web",
   "descripcion": "Aprende a robar el flujo de datos original de páginas con múltiples reproductores (Iframes) para forzar la descarga del video:\n\n1. Abre la página del video en tu navegador.\n2. Presiona F12 (o clic derecho -> Inspeccionar) y ve a la pestaña 'Red' (Network).\n3. Dale 'Play' al video para que comience a reproducirse.\n4. En la barra de filtro escribe: m3u8 o mp4.\n5. Haz clic derecho en el archivo que aparezca y selecciona 'Copiar dirección de enlace'.\n6. Ve a TREMEND -> Categoría 'Soporte Técnico' -> Función 4 (Descargador Universal Multimedia) y pega el enlace allí.",
   "advertencia": "Este método no falla porque intercepta el archivo en bruto desde el router de tu navegador, burlando los reproductores falsos y la encriptación de la página."
+},
+  {
+  "titulo": "Imprimir Infografías Perfectas en Tamaño Carta",
+  "autor": "TREMEND Toolkit",
+  "plataforma": "Nitro PDF Pro / Impresoras Locales",
+  "descripcion": "Solución para imprimir infografías gigantes o de dimensiones personalizadas (como las de Canva) en hojas tamaño Carta, sin recortar bordes ni pagar suscripciones Pro:\n\n1. Exporta o descarga tu infografía en formato PDF.\n2. Abre el archivo PDF utilizando el programa Nitro PDF Pro.\n3. Presiona 'Ctrl + P' para abrir el menú de impresión.\n4. En las 'Propiedades' de tu impresora, asegúrate de que el tamaño de papel sea estrictamente 'Carta' (Letter).\n5. En la sección de 'Manejo de página' de Nitro, marca la opción de 'Ajustar a área de impresión' (o encoger).\n6. Cambia la orientación (Horizontal/Vertical) para que el diseño se encuadre perfectamente en la vista previa.\n7. Imprime. El software re-escalará todos los gráficos manteniendo la resolución intacta.",
+  "advertencia": "Verifica siempre la 'Vista Previa' antes de enviar el documento a la impresora para asegurar que los márgenes blancos sean los correctos y el contenido no se deforme."
 }
 ]
