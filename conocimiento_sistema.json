@@ -1,0 +1,362 @@
+{
+  "version": "1.0",
+  "ultima_actualizacion": "2026-12-09",
+  "servicios": [
+    {
+      "patron": "diagtrack",
+      "nombre": "Telemetría de Microsoft (DiagTrack)",
+      "categoria": "Telemetría",
+      "veredicto": "DESHABILITAR",
+      "razon": "Envía datos de uso y diagnóstico continuamente a Microsoft en segundo plano.",
+      "condicion": "Seguro en cualquier PC"
+    },
+    {
+      "patron": "inventorysvc",
+      "nombre": "Inventario de Compatibilidad (InventorySvc)",
+      "categoria": "Telemetría",
+      "veredicto": "DESHABILITAR",
+      "razon": "Escanea y reporta inventario de aplicaciones instaladas para telemetría de Windows.",
+      "condicion": "Seguro en cualquier PC"
+    },
+    {
+      "patron": "sysmain",
+      "nombre": "SysMain (Superfetch)",
+      "categoria": "Rendimiento SSD",
+      "veredicto": "DESHABILITAR",
+      "razon": "Precarga programas en RAM. En PCs con SSD/NVMe y poca RAM (<= 8 GB) consume memoria y escrituras innecesarias.",
+      "condicion": "Recomendado si tu disco C: es SSD/NVMe"
+    },
+    {
+      "patron": "udcservice",
+      "nombre": "Lenovo Universal Device Client (UDCService)",
+      "categoria": "Bloatware OEM (Lenovo)",
+      "veredicto": "DESHABILITAR",
+      "razon": "Recolecta telemetría de Lenovo y mantiene activos procesos de notificaciones (NotifyMe / CoreTelemetryPlugin).",
+      "condicion": "Seguro si no usas Lenovo Vantage"
+    },
+    {
+      "patron": "lenovovantageservice",
+      "nombre": "Lenovo Vantage Service",
+      "categoria": "Bloatware OEM (Lenovo)",
+      "veredicto": "DESHABILITAR",
+      "razon": "Suite pesada del fabricante; puede sustituirse por alternativas ligeras como Lenovo Legion Toolkit.",
+      "condicion": "Seguro si no usas Lenovo Vantage"
+    },
+    {
+      "patron": "glidex",
+      "nombre": "Servicios ASUS GlideX",
+      "categoria": "Bloatware / Residuo",
+      "veredicto": "DESHABILITAR",
+      "razon": "Servicios de pantalla extendida de ASUS; innecesarios si no usas GlideX activamente.",
+      "condicion": "Seguro si no usas GlideX"
+    },
+    {
+      "patron": "lfsvc",
+      "nombre": "Servicio de Geolocalización (lfsvc)",
+      "categoria": "Privacidad",
+      "veredicto": "OPCIONAL",
+      "razon": "Rastrea la ubicación del equipo para apps de Windows.",
+      "condicion": "Deshabilitar si no usas mapas o ubicación en apps"
+    },
+    {
+      "patron": "mapsbroker",
+      "nombre": "Administrador de Mapas Descargados",
+      "categoria": "Innecesario",
+      "veredicto": "DESHABILITAR",
+      "razon": "Actualiza mapas offline de la app Mapas de Windows.",
+      "condicion": "Seguro si no usas Mapas offline"
+    },
+    {
+      "patron": "wsearch",
+      "nombre": "Windows Search (Indexador)",
+      "categoria": "Rendimiento",
+      "veredicto": "OPCIONAL",
+      "razon": "Indexa archivos en disco consumiendo CPU/RAM/SSD en segundo plano.",
+      "condicion": "Deshabilitar solo si usas Everything u otro buscador rápido"
+    },
+    {
+      "patron": "dosvc",
+      "nombre": "Optimización de Distribución (P2P Updates)",
+      "categoria": "Red / Ancho de banda",
+      "veredicto": "OPCIONAL",
+      "razon": "Usa tu conexión para compartir actualizaciones de Windows con otros equipos.",
+      "condicion": "Recomendado limitar o detener si tienes internet lento"
+    },
+    {
+      "patron": "dusmsvc",
+      "nombre": "Uso de Datos (DusmSvc)",
+      "categoria": "Telemetría / Red",
+      "veredicto": "OPCIONAL",
+      "razon": "Registra estadísticas de consumo de red por aplicación.",
+      "condicion": "Seguro si no controlas límites de datos móviles en Windows"
+    },
+    {
+      "patron": "wersvc",
+      "nombre": "Informe de Errores de Windows (WerSvc)",
+      "categoria": "Telemetría",
+      "veredicto": "DESHABILITAR",
+      "razon": "Recopila volcados de fallos para enviarlos a Microsoft.",
+      "condicion": "Seguro en cualquier PC"
+    },
+    {
+      "patron": "onesyncsvc",
+      "nombre": "Host de Sincronización (OneSyncSvc)",
+      "categoria": "Sincronización",
+      "veredicto": "OPCIONAL",
+      "razon": "Sincroniza Correo, Calendario y Contactos nativos de Microsoft.",
+      "condicion": "Deshabilitar si usas Gmail/web en lugar de las apps nativas"
+    },
+    {
+      "patron": "cdpsvc",
+      "nombre": "Plataforma de Dispositivos Conectados (CDPSvc)",
+      "categoria": "Sincronización",
+      "veredicto": "OPCIONAL",
+      "razon": "Conecta el PC con Enlace Móvil y experiencias entre dispositivos.",
+      "condicion": "Deshabilitar si no usas Enlace Móvil / Reanudar"
+    },
+    {
+      "patron": "cdpusersvc",
+      "nombre": "Servicio de Usuario de Dispositivos Conectados",
+      "categoria": "Sincronización",
+      "veredicto": "OPCIONAL",
+      "razon": "Instancia por usuario de la plataforma Cross-Device / Phone Link.",
+      "condicion": "Deshabilitar si no usas Enlace Móvil"
+    },
+    {
+      "patron": "xblauthmanager",
+      "nombre": "Xbox Live Auth Manager",
+      "categoria": "Gaming / Bloatware",
+      "veredicto": "OPCIONAL",
+      "razon": "Autenticación para servicios Xbox / Game Pass.",
+      "condicion": "Deshabilitar si no juegas títulos de Xbox/MS Store"
+    },
+    {
+      "patron": "xblgamesave",
+      "nombre": "Partida Guardada de Xbox Live",
+      "categoria": "Gaming / Bloatware",
+      "veredicto": "OPCIONAL",
+      "razon": "Sincronización en la nube de partidas Xbox.",
+      "condicion": "Deshabilitar si no usas Xbox/Game Pass"
+    },
+    {
+      "patron": "xboxgipsvc",
+      "nombre": "Xbox Accessory Management Service",
+      "categoria": "Gaming / Bloatware",
+      "veredicto": "OPCIONAL",
+      "razon": "Gestión de accesorios y controles Xbox.",
+      "condicion": "Deshabilitar si no conectas mandos Xbox"
+    },
+    {
+      "patron": "xboxnetapisvc",
+      "nombre": "Servicio de Red de Xbox Live",
+      "categoria": "Gaming / Bloatware",
+      "veredicto": "OPCIONAL",
+      "razon": "Funciones de red para juegos de Xbox Live.",
+      "condicion": "Deshabilitar si no usas Xbox Live"
+    },
+    {
+      "patron": "remoteregistry",
+      "nombre": "Registro Remoto",
+      "categoria": "Seguridad",
+      "veredicto": "DESHABILITAR",
+      "razon": "Permite modificar el Registro desde otro equipo en red; innecesario y riesgoso en PCs personales.",
+      "condicion": "Seguro deshabilitar en PCs de hogar/oficina"
+    },
+    {
+      "patron": "retaildemo",
+      "nombre": "Servicio de Demostración Comercial",
+      "categoria": "Innecesario",
+      "veredicto": "DESHABILITAR",
+      "razon": "Solo sirve para PCs de exhibición en tiendas.",
+      "condicion": "Seguro en cualquier PC"
+    },
+    {
+      "patron": "fax",
+      "nombre": "Servicio de Fax",
+      "categoria": "Innecesario",
+      "veredicto": "DESHABILITAR",
+      "razon": "Soporte heredado para envío de faxes por módem telefónico.",
+      "condicion": "Seguro si no usas fax físico"
+    },
+    {
+      "patron": "spooler",
+      "nombre": "Cola de Impresión (Spooler)",
+      "categoria": "Periféricos",
+      "veredicto": "PROTEGIDO",
+      "razon": "Indispensable para imprimir y generar PDFs por impresora virtual.",
+      "condicion": "NO deshabilitar si usas impresora"
+    },
+    {
+      "patron": "qcomwlansrv",
+      "nombre": "Driver Wi-Fi Qualcomm Atheros",
+      "categoria": "Driver Crítico",
+      "veredicto": "PROTEGIDO",
+      "razon": "Controlador de tarjeta inalámbrica. Detenerlo desconecta el Wi-Fi.",
+      "condicion": "NO TOCAR"
+    },
+    {
+      "patron": "windefend",
+      "nombre": "Antivirus de Microsoft Defender",
+      "categoria": "Seguridad Crítica",
+      "veredicto": "PROTEGIDO",
+      "razon": "Protección antimalware en tiempo real del sistema.",
+      "condicion": "NO TOCAR"
+    },
+    {
+      "patron": "mpssvc",
+      "nombre": "Firewall de Windows Defender",
+      "categoria": "Seguridad Crítica",
+      "veredicto": "PROTEGIDO",
+      "razon": "Escudo de red perimetral del sistema operativo.",
+      "condicion": "NO TOCAR"
+    }
+  ],
+  "procesos": [
+    {
+      "patron": "coretelemetryplugin.exe",
+      "nombre": "NotifyMe / Lenovo CoreTelemetryPlugin",
+      "categoria": "Telemetría OEM",
+      "veredicto": "ELIMINAR",
+      "razon": "Subproceso de recolección de datos de Lenovo UDC; se elimina deshabilitando UDCService.",
+      "condicion": "Seguro si no usas Lenovo Vantage"
+    },
+    {
+      "patron": "messagingplugin.exe",
+      "nombre": "NotifyMe / Lenovo MessagingPlugin",
+      "categoria": "Bloatware OEM",
+      "veredicto": "ELIMINAR",
+      "razon": "Plugin de notificaciones promocionales y alertas de Lenovo en segundo plano.",
+      "condicion": "Seguro si no usas Lenovo Vantage"
+    },
+    {
+      "patron": "epupdmon.exe",
+      "nombre": "Epson Software Updater",
+      "categoria": "Actualizador Redundante",
+      "veredicto": "ELIMINAR",
+      "razon": "Proceso de 32 bits que busca actualizaciones de Epson constantemente sin ser necesario para imprimir.",
+      "condicion": "Desinstalar 'Epson Software Updater' o finalizar"
+    },
+    {
+      "patron": "eppccmon.exe",
+      "nombre": "Epson Printer Connection Checker",
+      "categoria": "Monitor Redundante",
+      "veredicto": "OPCIONAL",
+      "razon": "Vigila el estado de la impresora Epson en RAM; imprimir funciona igual sin él.",
+      "condicion": "Seguro cerrar o quitar del inicio"
+    },
+    {
+      "patron": "widgetservice.exe",
+      "nombre": "Windows 11 Widgets Service",
+      "categoria": "Consumo RAM / WebView2",
+      "veredicto": "ELIMINAR",
+      "razon": "Mantiene múltiples procesos msedgewebview2.exe consumiendo 80-150 MB de RAM para noticias y clima.",
+      "condicion": "Seguro si no usas el panel de Widgets"
+    },
+    {
+      "patron": "widgets.exe",
+      "nombre": "Panel de Widgets Windows 11",
+      "categoria": "Consumo RAM / WebView2",
+      "veredicto": "ELIMINAR",
+      "razon": "Interfaz web embebida que dispara el consumo de RAM en equipos de 8 GB o menos.",
+      "condicion": "Seguro si no usas Widgets"
+    },
+    {
+      "patron": "crossdeviceresume.exe",
+      "nombre": "Reanudar / Cross-Device Experience",
+      "categoria": "Sincronización",
+      "veredicto": "OPCIONAL",
+      "razon": "Servicio de continuidad entre teléfono y PC.",
+      "condicion": "Seguro cerrar si no usas Enlace Móvil"
+    },
+    {
+      "patron": "helperservice.exe",
+      "nombre": "Free Download Manager Helper",
+      "categoria": "Segundo Plano",
+      "veredicto": "OPCIONAL",
+      "razon": "Mantiene el motor de FDM activo aunque la aplicación esté cerrada.",
+      "condicion": "Cerrar cuando no estés descargando archivos"
+    },
+    {
+      "patron": "utweb.exe",
+      "nombre": "Motor Web/Torrent en Segundo Plano (FDM/uTorrent)",
+      "categoria": "Segundo Plano",
+      "veredicto": "OPCIONAL",
+      "razon": "Consume RAM y red en segundo plano incluso sin descargas activas.",
+      "condicion": "Cerrar si no estás usando torrents/FDM"
+    },
+    {
+      "patron": "rainmeter.exe",
+      "nombre": "Rainmeter (Widgets de Escritorio)",
+      "categoria": "Personalización",
+      "veredicto": "OPCIONAL",
+      "razon": "Consume RAM y CPU constante para decorar el escritorio.",
+      "condicion": "Cerrar o desinstalar si priorizas rendimiento"
+    }
+  ],
+  "programas": [
+    {
+      "patron": "clipchamp",
+      "nombre": "Microsoft Clipchamp",
+      "categoria": "Bloatware Preinstalado",
+      "veredicto": "ELIMINAR",
+      "razon": "Editor de video preinstalado por Windows; ocupa espacio si ya usas CapCut u otro editor.",
+      "condicion": "Seguro desinstalar si no lo usas"
+    },
+    {
+      "patron": "lenovo vantage",
+      "nombre": "Lenovo Vantage",
+      "categoria": "Bloatware OEM",
+      "veredicto": "ELIMINAR",
+      "razon": "App pesada de Lenovo que arrastra servicios de telemetría y notificaciones.",
+      "condicion": "Recomendado desinstalar (puedes usar Lenovo Legion Toolkit)"
+    },
+    {
+      "patron": "epson software updater",
+      "nombre": "Epson Software Updater",
+      "categoria": "Actualizador Innecesario",
+      "veredicto": "ELIMINAR",
+      "razon": "Solo busca parches de utilidades Epson; los drivers de impresión siguen funcionando perfecto sin él.",
+      "condicion": "Seguro desinstalar"
+    },
+    {
+      "patron": "glidex",
+      "nombre": "ASUS GlideX",
+      "categoria": "Software OEM Externo",
+      "veredicto": "ELIMINAR",
+      "razon": "Instala 4 servicios en segundo plano; innecesario si no usas una tablet como segunda pantalla.",
+      "condicion": "Seguro desinstalar si no lo usas"
+    },
+    {
+      "patron": "disney",
+      "nombre": "Disney+ (App Store)",
+      "categoria": "App Prescindible",
+      "veredicto": "OPCIONAL",
+      "razon": "Envoltorio web que se puede reemplazar abriendo Disney+ en el navegador.",
+      "condicion": "Desinstalar si prefieres usar navegador"
+    },
+    {
+      "patron": "instagram",
+      "nombre": "Instagram (App Store)",
+      "categoria": "App Prescindible",
+      "veredicto": "OPCIONAL",
+      "razon": "App PWA que ocupa caché adicional frente al navegador.",
+      "condicion": "Desinstalar si prefieres usar navegador"
+    },
+    {
+      "patron": "webexperience",
+      "nombre": "Windows Web Experience Pack (Widgets)",
+      "categoria": "Bloatware Windows 11",
+      "veredicto": "ELIMINAR",
+      "razon": "Responsable del panel de Widgets y de múltiples procesos msedgewebview2.exe en RAM.",
+      "condicion": "Seguro desinstalar si no usas Widgets"
+    },
+    {
+      "patron": "copilot",
+      "nombre": "Microsoft Copilot App",
+      "categoria": "Bloatware IA",
+      "veredicto": "OPCIONAL",
+      "razon": "Aplicación web embebida que consume memoria WebView2 en segundo plano.",
+      "condicion": "Desinstalar si usas otras IA en el navegador"
+    }
+  ]
+}
