@@ -17,5 +17,14 @@
     "advertencia": "⚠️ Nota: Requiere configuración técnica. Debes proveer tus propias claves API (ej. OpenRouter) en la configuración local de la página para que los modelos respondan.",
     "es_enlace": true,
     "enlace": "https://github.com/elder-plinius/G0DM0D3"
+  },
+  {
+    "titulo": "Filee (Conversor Offline de 263 Formatos)",
+    "autor": "Myeonggu Kim / KnifeLemon (Licencia MIT)",
+    "categoria": "Productividad y Multimedia",
+    "descripcion": "Conversor gratuito y de código abierto que transforma 263 formatos 100% offline (imágenes HEIC/AVIF/WEBP, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books y comprimidos) arrastrando archivos sobre su menú radial Donut sin subir nada a internet ni requerir Office.",
+    "advertencia": "",
+    "es_enlace": true,
+    "enlace": "https://github.com/KnifeLemon/Filee"
   }
 ]
