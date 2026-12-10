@@ -430,5 +430,23 @@
     "categoria": "Productividad / Documentos",
     "descripcion": "El visor de documentos universal del entorno KDE. Multiplataforma, ligero y ultrarrápido para leer PDF, ePub, cómics, imágenes y renderizar Markdown.",
     "enlace": "https://okular.kde.org/es/"
+  },
+  {
+    "nombre": "Perchance AI Image Generator",
+    "categoria": "Inteligencia Artificial y Diseño",
+    "descripcion": "Generador gratuito de imágenes con IA directo en el navegador y sin registro obligatorio. Permite elegir estilos artísticos (como anime pintado), formato, cantidad de resultados simultáneos, mejora automática de prompts y galería privada local. (Créditos: Perchance.org).",
+    "enlace": "https://perchance.org/ai-text-to-image-generator"
+  },
+  {
+    "nombre": "Small Magic (Patch.gg)",
+    "categoria": "Juegos Web y Entretenimiento",
+    "descripcion": "Juego 3D de combates con magia directamente en el navegador sin descargar nada, alojado en la plataforma Patch.gg donde además puedes descubrir, crear y hacer remix de otros juegos web interactivos. (Créditos: @blendi, @rehan, @pmar y @nick en Patch.gg).",
+    "enlace": "https://patch.gg/games/blendi/small-magic"
+  },
+  {
+    "nombre": "Picarta AI (Geolocalización OSINT)",
+    "categoria": "OSINT e Inteligencia Artificial",
+    "descripcion": "Motor de geolocalización forense con IA que identifica en qué parte del mundo fue tomada una fotografía entregando coordenadas GPS y porcentaje de confianza, sin necesidad de que la imagen tenga metadatos EXIF. Funciona subiendo la foto o pegando su enlace. (Créditos: Picarta.ai).",
+    "enlace": "https://picarta.ai/"
   }
 ]
