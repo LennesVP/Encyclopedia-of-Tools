@@ -41,5 +41,13 @@
   "plataforma": "Nitro PDF Pro / Impresoras Locales",
   "descripcion": "Solución para imprimir infografías gigantes o de dimensiones personalizadas (como las de Canva) en hojas tamaño Carta, sin recortar bordes ni pagar suscripciones Pro:\n\n1. Exporta o descarga tu infografía en formato PDF.\n2. Abre el archivo PDF utilizando el programa Nitro PDF Pro.\n3. Presiona 'Ctrl + P' para abrir el menú de impresión.\n4. En las 'Propiedades' de tu impresora, asegúrate de que el tamaño de papel sea estrictamente 'Carta' (Letter).\n5. En la sección de 'Manejo de página' de Nitro, marca la opción de 'Ajustar a área de impresión' (o encoger).\n6. Cambia la orientación (Horizontal/Vertical) para que el diseño se encuadre perfectamente en la vista previa.\n7. Imprime. El software re-escalará todos los gráficos manteniendo la resolución intacta.",
   "advertencia": "Verifica siempre la 'Vista Previa' antes de enviar el documento a la impresora para asegurar que los márgenes blancos sean los correctos y el contenido no se deforme."
-}
+},
+  {
+    "titulo": "Compartir tu App Local por Internet desde VS Code (Sin Desplegar)",
+    "autor": "Microsoft (Visual Studio Code - Dev Tunnels)",
+    "plataforma": "General",
+    "descripcion": "Comparte cualquier proyecto web que estés corriendo en local (Vite, React, Python, Node, PHP, etc.) mediante una URL temporal sin subirlo a un servidor:\n\n1. Inicia tu aplicación en local desde la terminal de VS Code (ej. pnpm run dev o npm run dev) y copia el número de puerto donde abrió (ej. 5173).\n2. En el panel inferior de VS Code, abre la pestaña 'Ports' (Puertos), junto a 'Terminal'.\n3. Haz clic en 'Add Port' (o 'Forward a Port'), pega el número de puerto (5173) y presiona Enter.\n4. VS Code generará automáticamente una dirección en 'Forwarded Address' (ej. https://xxxx-5173.devtunnels.ms).\n5. Por defecto queda en modo Privado: si quieres que cualquier persona entre sin iniciar sesión, haz clic derecho sobre el puerto -> 'Port Visibility' -> 'Public'.\n6. Copia el enlace y compártelo para que prueben tu app en vivo.",
+    "advertencia": "⚠️ Seguridad: Cuando termines las pruebas, haz clic derecho en el puerto reenviado y selecciona 'Stop Forwarding Port' para cerrar el túnel y no dejar tu servidor local expuesto a internet.",
+    "enlace": "https://code.visualstudio.com/docs/editor/port-forwarding"
+  }
 ]
