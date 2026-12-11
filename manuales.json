@@ -49,5 +49,13 @@
     "descripcion": "Comparte cualquier proyecto web que estés corriendo en local (Vite, React, Python, Node, PHP, etc.) mediante una URL temporal sin subirlo a un servidor:\n\n1. Inicia tu aplicación en local desde la terminal de VS Code (ej. pnpm run dev o npm run dev) y copia el número de puerto donde abrió (ej. 5173).\n2. En el panel inferior de VS Code, abre la pestaña 'Ports' (Puertos), junto a 'Terminal'.\n3. Haz clic en 'Add Port' (o 'Forward a Port'), pega el número de puerto (5173) y presiona Enter.\n4. VS Code generará automáticamente una dirección en 'Forwarded Address' (ej. https://xxxx-5173.devtunnels.ms).\n5. Por defecto queda en modo Privado: si quieres que cualquier persona entre sin iniciar sesión, haz clic derecho sobre el puerto -> 'Port Visibility' -> 'Public'.\n6. Copia el enlace y compártelo para que prueben tu app en vivo.",
     "advertencia": "⚠️ Seguridad: Cuando termines las pruebas, haz clic derecho en el puerto reenviado y selecciona 'Stop Forwarding Port' para cerrar el túnel y no dejar tu servidor local expuesto a internet.",
     "enlace": "https://code.visualstudio.com/docs/editor/port-forwarding"
+  },
+  {
+    "titulo": "Solucionar Error de Inicio de Sesión en Hotmail / Outlook (Bloqueo de IP)",
+    "autor": "Cloudflare (WARP 1.1.1.1) — Guía TREMEND",
+    "plataforma": "Windows",
+    "descripcion": "Si ingresas bien tu correo y contraseña en Hotmail/Outlook pero Microsoft te bloquea con el mensaje 'Inténtalo de nuevo con otro dispositivo, usa una VPN u otro método de autenticación', el problema suele ser la reputación de tu IP compartida (CGNAT). Solución rápida:\n\n1. Descarga el instalador oficial (.msi) de Cloudflare WARP desde el enlace de documentación.\n2. Ejecuta el archivo Cloudflare_WARP.msi, presiona Next -> Install -> Finish.\n3. En la esquina inferior derecha de Windows, haz clic en la flecha hacia arriba (^) de la barra de tareas y abre el ícono de la nube (Cloudflare WARP).\n4. Presiona Siguiente, acepta la política de privacidad y activa el interruptor de WARP hasta que indique 'Conectado'.\n5. Recarga la pestaña de Hotmail/Outlook, vuelve a ingresar tu contraseña y accederás sin bloqueo.",
+    "advertencia": "💡 Tip de uso: Puedes apagar el interruptor de WARP apenas termines de iniciar sesión en tu correo si notas cambios de latencia en juegos o apps bancarias locales.",
+    "enlace": "https://developers.cloudflare.com/cloudflare-one/connections/connect-devices/warp/download-warp/"
   }
 ]
