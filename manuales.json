@@ -57,5 +57,13 @@
     "descripcion": "Si ingresas bien tu correo y contraseña en Hotmail/Outlook pero Microsoft te bloquea con el mensaje 'Inténtalo de nuevo con otro dispositivo, usa una VPN u otro método de autenticación', el problema suele ser la reputación de tu IP compartida (CGNAT). Solución rápida:\n\n1. Descarga el instalador oficial (.msi) de Cloudflare WARP desde el enlace de documentación.\n2. Ejecuta el archivo Cloudflare_WARP.msi, presiona Next -> Install -> Finish.\n3. En la esquina inferior derecha de Windows, haz clic en la flecha hacia arriba (^) de la barra de tareas y abre el ícono de la nube (Cloudflare WARP).\n4. Presiona Siguiente, acepta la política de privacidad y activa el interruptor de WARP hasta que indique 'Conectado'.\n5. Recarga la pestaña de Hotmail/Outlook, vuelve a ingresar tu contraseña y accederás sin bloqueo.",
     "advertencia": "💡 Tip de uso: Puedes apagar el interruptor de WARP apenas termines de iniciar sesión en tu correo si notas cambios de latencia en juegos o apps bancarias locales.",
     "enlace": "https://developers.cloudflare.com/cloudflare-one/connections/connect-devices/warp/download-warp/"
+  },
+  {
+    "titulo": "Instalar Windows 11 Sin Cuenta de Microsoft (Cuenta Local Sin Reiniciar)",
+    "autor": "Microsoft Windows OOBE (Truco compartido por PC Fácil Digital)",
+    "plataforma": "Windows",
+    "descripcion": "Salta la obligación de iniciar sesión con una cuenta de Microsoft al instalar o formatear Windows 11 (incluso en versiones 24H2/25H2 y sin reiniciar el PC):\n\n1. Cuando el instalador llegue a la pantalla de inicio de sesión de Microsoft, presiona Shift + F10 para abrir la consola CMD (en algunos portátiles debes presionar Fn + Shift + F10).\n2. Escribe exactamente el siguiente comando y presiona Enter:\n   start ms-cxh:localonly\n3. Se abrirá de inmediato la ventana clásica 'Crear un usuario para este equipo' sin reiniciar la computadora.\n4. Escribe el nombre de usuario local que deseas usar.\n5. Contraseña (opcional): Si pones contraseña, Windows te pedirá 3 preguntas de seguridad. Si la dejas en blanco y das clic en Siguiente, omites también las preguntas de seguridad.\n6. Configura la privacidad y entrarás directo al escritorio con tu cuenta local.",
+    "advertencia": "💡 Respaldo para versiones antiguas: Si en una ISO vieja de Windows 11 el comando no abre la ventana, desconecta el cable/Wi-Fi y usa el método clásico 'oobe\\bypassnro' (ese sí reinicia el equipo).",
+    "enlace": "https://learn.microsoft.com/es-es/windows-hardware/customize/desktop/oobe"
   }
 ]
