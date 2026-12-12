@@ -448,5 +448,17 @@
     "categoria": "OSINT e Inteligencia Artificial",
     "descripcion": "Motor de geolocalización forense con IA que identifica en qué parte del mundo fue tomada una fotografía entregando coordenadas GPS y porcentaje de confianza, sin necesidad de que la imagen tenga metadatos EXIF. Funciona subiendo la foto o pegando su enlace. (Créditos: Picarta.ai).",
     "enlace": "https://picarta.ai/"
+  },
+  {
+    "nombre": "WASM Arcade",
+    "categoria": "Juegos Web y Entretenimiento",
+    "descripcion": "Plataforma gratuita con más de 500 juegos clásicos ejecutados directamente en el navegador mediante WebAssembly y emulador Ruffle, sin instalaciones ni registro. Incluye títulos de PC en 3D (como GTA), Neo Geo, Capcom Arcade (Street Fighter, Final Fight, Darkstalkers), Arcade Classics (Sega, Midway, Taito), juegos Flash, botón aleatorio y función para reanudar tu última partida. (Créditos: wasmarcade.com).",
+    "enlace": "https://wasmarcade.com/"
+  },
+  {
+    "nombre": "Ported 2 Browser",
+    "categoria": "Juegos Web y Entretenimiento",
+    "descripcion": "Directorio colaborativo con cerca de 300 juegos clásicos y modernos portados para jugarse directo en el navegador (incluyendo puertos de PC y PlayStation 2 como Max Payne, Kingdom Hearts II, Lemmings o Melty Blood). Permite filtrar por puertos clásicos, web instantánea/H5, multijugador y compatibilidad táctil, además de ofrecer colecciones, guías y lista de favoritos. (Créditos: ported2browser.org).",
+    "enlace": "https://ported2browser.org/"
   }
 ]
