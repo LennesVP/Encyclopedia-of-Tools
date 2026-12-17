@@ -65,5 +65,13 @@
     "descripcion": "Salta la obligación de iniciar sesión con una cuenta de Microsoft al instalar o formatear Windows 11 (incluso en versiones 24H2/25H2 y sin reiniciar el PC):\n\n1. Cuando el instalador llegue a la pantalla de inicio de sesión de Microsoft, presiona Shift + F10 para abrir la consola CMD (en algunos portátiles debes presionar Fn + Shift + F10).\n2. Escribe exactamente el siguiente comando y presiona Enter:\n   start ms-cxh:localonly\n3. Se abrirá de inmediato la ventana clásica 'Crear un usuario para este equipo' sin reiniciar la computadora.\n4. Escribe el nombre de usuario local que deseas usar.\n5. Contraseña (opcional): Si pones contraseña, Windows te pedirá 3 preguntas de seguridad. Si la dejas en blanco y das clic en Siguiente, omites también las preguntas de seguridad.\n6. Configura la privacidad y entrarás directo al escritorio con tu cuenta local.",
     "advertencia": "💡 Respaldo para versiones antiguas: Si en una ISO vieja de Windows 11 el comando no abre la ventana, desconecta el cable/Wi-Fi y usa el método clásico 'oobe\\bypassnro' (ese sí reinicia el equipo).",
     "enlace": "https://learn.microsoft.com/es-es/windows-hardware/customize/desktop/oobe"
+  },
+    {
+    "titulo": "Entrar a Modo Seguro por PowerShell (1 Sola Vez, Sin Bucle) Cuando Todo Está Bloqueado",
+    "autor": "@SolutecStoreEC — Guía de Rescate TREMEND",
+    "plataforma": "Windows",
+    "descripcion": "Útil cuando un equipo dañado o bloqueado no permite abrir msconfig, regedit, programas ni puertos USB, pero sí abre PowerShell como Administrador:\n\n1. Abre PowerShell como Administrador.\n2. Ejecuta este comando exacto:\n   bcdedit.exe /set \"{current}\" onetimeadvancedoptions on; if ($LASTEXITCODE -eq 0) { shutdown.exe /r /t 0 }\n3. Al reiniciar aparecerá la pantalla azul 'Configuración de inicio' (solo por esa vez, sin quedar atrapado en bucle):\n   • Presiona 4 para Modo Seguro (respaldar archivos).\n   • Presiona 5 para Modo Seguro con funciones de red.\n   • Presiona 7 para instalar drivers sin firma digital.\n\n💡 En TREMEND puedes ejecutarlo con chequeo previo de BitLocker, copiar el comando remoto o exportar un .BAT desde Soporte Técnico -> #9.",
+    "advertencia": "⚠️ Si el disco C: tiene BitLocker activado, respalda primero tu clave de recuperación de 48 dígitos (Diagnóstico -> #14) antes de reiniciar.",
+    "enlace": "https://github.com/LennesVP/TREMEND"
   }
 ]
